@@ -1,0 +1,5 @@
+node_modules
+.env
+.session
+.openclaw
+.wwebjs_auth
